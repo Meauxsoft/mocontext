@@ -39,7 +39,8 @@ is planned for a later release.
 1. **Install [Mo-Search](https://www.meauxsoft.com)** (Windows 10/11).
    MoContext is included in the same installer. Tick its box on the installer's
    finish page, or turn it on in Mo-Search's settings, then finish its short
-   setup.
+   setup. You can also install with `winget install Meauxsoft.MoSearch`; WinGet
+   skips the finish page, so turn MoContext on in Mo-Search's settings.
 2. **Connect your client** to `http://127.0.0.1:43210/mcp`:
 
 The [guided setup helper](https://www.meauxsoft.com/MoContext.html#connect)
